@@ -1,0 +1,58 @@
+## 📦 Project Dependencies & Installation Guide  
+
+This project uses several Python libraries for data processing, visualization, and machine learning.
+
+---
+
+## 🔹 Core Data Processing Libraries  
+
+pip install pandas  
+pip install numpy  
+
+---
+
+## 🔹 Data Visualization Libraries  
+
+pip install matplotlib  
+pip install seaborn  
+
+---
+
+## 🔹 Machine Learning Libraries  
+
+pip install scikit-learn  
+
+---
+
+## 🔹 Scientific Computing  
+
+pip install scipy  
+
+---
+
+## 🔹 (Optional) Jupyter Notebook  
+
+pip install notebook  
+
+---
+
+## ⚙️ Install All Dependencies at Once  
+
+pip install -r requirements.txt  
+
+---
+
+## 🧠 Notes  
+
+- Use Python 3.8 or above  
+- Recommended to use a virtual environment  
+- All libraries are standard and widely supported  
+
+---
+
+## ✅ Summary  
+
+Data Processing: pandas, numpy  
+Visualization: matplotlib, seaborn  
+Machine Learning: scikit-learn  
+Scientific Computing: scipy  
